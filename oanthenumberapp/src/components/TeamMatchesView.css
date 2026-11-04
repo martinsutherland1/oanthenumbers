@@ -57,3 +57,9 @@
     gap: 8px;
   }
 }
+
+.team-match-awaiting {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-style: italic;
+}

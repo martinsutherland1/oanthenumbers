@@ -12,7 +12,7 @@ on:
       league:
         description: League to collect
         type: choice
-        options: [all, spfl, epl, laliga, bundesliga, seriea, ligue1]
+        options: [all, spfl, epl, laliga, bundesliga, seriea, ligue1, championsleague, europaleague, conferenceleague]
         default: all
       collect_all:
         description: Re-collect every played fixture, ignoring data already collected
@@ -39,7 +39,7 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           LEAGUE_INPUT: ${{ inputs.league }}
         run: |
-          all="spfl epl laliga bundesliga seriea ligue1"
+          all="spfl epl laliga bundesliga seriea ligue1 championsleague europaleague conferenceleague"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             case "$LEAGUE_INPUT" in
               all) leagues="$all" ;;

@@ -39,9 +39,15 @@ function ResultRow({ match, team, onSelect }: { match: TeamMatch; team: string; 
       </span>
       <span className={`fixture-team fixture-home ${teamClass(match.home_team, team)}`}>{getTeamName(match.home_team)}</span>
       <span className="fixture-score">
-        <strong>{match.result!.home_goals}</strong>
-        <span className="fixture-dash">–</span>
-        <strong>{match.result!.away_goals}</strong>
+        {match.result ? (
+          <>
+            <strong>{match.result.home_goals}</strong>
+            <span className="fixture-dash">–</span>
+            <strong>{match.result.away_goals}</strong>
+          </>
+        ) : (
+          <span className="team-match-awaiting">Result awaited</span>
+        )}
       </span>
       <span className={`fixture-team fixture-away ${teamClass(match.away_team, team)}`}>{getTeamName(match.away_team)}</span>
       {outcome && <span className={`team-match-outcome team-match-outcome-${outcome}`}>{outcome}</span>}

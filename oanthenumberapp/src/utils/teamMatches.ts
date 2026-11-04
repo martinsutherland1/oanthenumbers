@@ -71,7 +71,8 @@ export function matchResultsToSchedule(results: Fixture[], schedule: ScheduledFi
 }
 
 // Every match the team has played or has still to play, across all the given competitions.
-// Results come latest first, upcoming fixtures soonest first.
+// Results come latest first, upcoming fixtures soonest first. Played matches with no result yet
+// are included in `played` without a `result`.
 export function getTeamMatches(team: string, competitions: CompetitionSource[]): { played: TeamMatch[]; upcoming: TeamMatch[] } {
   const played: TeamMatch[] = [];
   const upcoming: TeamMatch[] = [];
@@ -95,9 +96,13 @@ export function getTeamMatches(team: string, competitions: CompetitionSource[]):
       });
     });
     schedule
-      // Matches dated before today have been played, even if their result isn't in yet
-      .filter(s => !playedEntries.has(s) && !isPastDate(s.date))
-      .forEach(s => upcoming.push({ ...base, date: s.date, time: s.time, round: s.round, home_team: s.home_team, away_team: s.away_team }));
+      .filter(s => !playedEntries.has(s))
+      .forEach(s => {
+        const match = { ...base, date: s.date, time: s.time, round: s.round, home_team: s.home_team, away_team: s.away_team };
+        // Dated before today, so played, but the result hasn't reached the data yet: listed
+        // with the results (without a score) rather than as an upcoming fixture
+        (isPastDate(s.date) ? played : upcoming).push(match);
+      });
   });
 
   return { played: played.sort(byDate).reverse(), upcoming: upcoming.sort(byDate) };

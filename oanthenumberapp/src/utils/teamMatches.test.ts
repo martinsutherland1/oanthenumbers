@@ -70,10 +70,11 @@ describe('team matches', () => {
     expect(upcoming.map(m => m.round)).toEqual([20]);
   });
 
-  it('leaves out fixtures dated before today even when their result is missing', () => {
-    vi.setSystemTime(new Date(2026, 7, 25));
-    const { upcoming } = getTeamMatches('a', [league, europe]);
-    expect(upcoming.map(m => m.date)).toEqual(['2026-08-28', '2026-08-30']);
+  it('lists a fixture dated before today with the results, without a score, when its result is missing', () => {
+    vi.setSystemTime(new Date(2026, 7, 29));
+    const { played, upcoming } = getTeamMatches('a', [league, europe]);
+    expect(upcoming.map(m => m.date)).toEqual(['2026-08-30']);
+    expect(played.filter(m => !m.result).map(m => [m.competition, m.date])).toEqual([['championsleague', '2026-08-28']]);
   });
 
   it('splits fixtures by competition in the given order', () => {
