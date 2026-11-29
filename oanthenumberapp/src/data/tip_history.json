@@ -2290,6 +2290,19 @@
   },
   {
     "league": "spfl",
+    "round": 15,
+    "date": "2026-11-29",
+    "time": "15:00",
+    "home": "heart-midlothian",
+    "away": "celtic",
+    "market": "btts",
+    "label": "Both teams to score",
+    "likelihood": 0.7,
+    "overall": false,
+    "loggedOn": "2026-11-29"
+  },
+  {
+    "league": "spfl",
     "round": 12,
     "date": "TBC",
     "home": "dundee-united",
