@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react';
 import type { Fixture, ScheduledFixture } from '../types';
-import { dateSortValue, extractTeams, formatMatchDate, isPastDate } from '../utils/dataProcessing';
+import { dateSortValue, formatMatchDate, isPastDate } from '../utils/dataProcessing';
 import { tipKey, type FixtureTip, type LeagueTips } from '../utils/bettingTips';
-import { createGoalProjectionContext, projectMatch } from '../utils/goalProjection';
+import { projectFixture } from '../utils/goalProjection';
 import { getTeamName } from '../utils/teamColors';
 import { matchResultsToSchedule } from '../utils/teamMatches';
 import { FixtureDetailModal, type FixtureDetailTarget } from './FixtureDetailModal';
@@ -107,11 +107,9 @@ export function FixturesView({ mode, results, lastSeasonFixtures, schedule, tips
   // Projected goals for the selected upcoming match; needs last season's results to rate teams
   const selectedTip = selected && !selected.result ? tipByPair.get(pairKey(selected.home_team, selected.away_team)) : undefined;
   const projection = useMemo(() => {
-    if (!selected || selected.result || lastSeasonFixtures.length === 0) return undefined;
+    if (!selected || selected.result) return undefined;
     if (selectedTip && selectedTip.match.date === selected.date) return selectedTip.match;
-    const teams = [...new Set([...extractTeams(results), ...schedule.flatMap(s => [s.home_team, s.away_team])])];
-    const ctx = createGoalProjectionContext(lastSeasonFixtures, teams);
-    return projectMatch(ctx, results, { ...selected, round: selected.round ?? 0 });
+    return projectFixture(results, lastSeasonFixtures, schedule, selected);
   }, [selected, selectedTip, results, lastSeasonFixtures, schedule]);
 
   const detail = selected && (

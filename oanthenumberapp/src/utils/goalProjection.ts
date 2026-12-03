@@ -245,6 +245,21 @@ export function projectMatch(
 // Projected goals for any pairing as of a set of played fixtures. Ratings and league scale
 // are worked out once, so many hypothetical fixtures can be projected cheaply. H2H is left
 // out (it is off by default and meetings don't change what a rating says about a side).
+// Projection for one upcoming fixture, rating teams from last season plus this season's results
+// before it. Undefined without last season's results (e.g. European competitions), as teams
+// can't be rated without them.
+export function projectFixture(
+  results: Fixture[],
+  lastSeason: Fixture[],
+  schedule: ScheduledFixture[],
+  match: { date: string; time?: string; round?: number; home_team: string; away_team: string }
+): MatchGoalProjection | undefined {
+  if (lastSeason.length === 0) return undefined;
+  const teams = [...new Set([...extractTeams(results), ...schedule.flatMap(s => [s.home_team, s.away_team])])];
+  const ctx = createGoalProjectionContext(lastSeason, teams);
+  return projectMatch(ctx, results, { ...match, round: match.round ?? 0 });
+}
+
 export function createFixtureGoalModel(
   ctx: GoalProjectionContext,
   playedFixtures: Fixture[]
