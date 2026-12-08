@@ -2624,6 +2624,34 @@
     "loggedOn": "2026-11-30"
   },
   {
+    "league": "epl",
+    "round": 15,
+    "date": "2026-12-12",
+    "time": "15:00",
+    "home": "liverpool",
+    "away": "leeds-united",
+    "market": "winOrDraw",
+    "side": "home",
+    "label": "Liverpool to win or draw",
+    "likelihood": 0.735,
+    "overall": false,
+    "loggedOn": "2026-12-08"
+  },
+  {
+    "league": "epl",
+    "round": 15,
+    "date": "2026-12-12",
+    "time": "15:00",
+    "home": "ipswich-town",
+    "away": "newcastle-united",
+    "market": "winOrDraw",
+    "side": "away",
+    "label": "Newcastle to win or draw",
+    "likelihood": 0.711,
+    "overall": false,
+    "loggedOn": "2026-12-08"
+  },
+  {
     "league": "spfl",
     "round": 18,
     "date": "2026-12-12",
@@ -2647,6 +2675,19 @@
     "side": "home",
     "label": "Dundee Utd to win",
     "likelihood": 0.644,
+    "overall": false,
+    "loggedOn": "2026-12-08"
+  },
+  {
+    "league": "epl",
+    "round": 15,
+    "date": "2026-12-13",
+    "time": "19:00",
+    "home": "crystal-palace",
+    "away": "manchester-united",
+    "market": "over25",
+    "label": "Over 2.5 goals",
+    "likelihood": 0.717,
     "overall": false,
     "loggedOn": "2026-12-08"
   },
@@ -2675,6 +2716,20 @@
     "side": "home",
     "label": "Celtic to win",
     "likelihood": 0.71,
+    "overall": false,
+    "loggedOn": "2026-12-08"
+  },
+  {
+    "league": "epl",
+    "round": 15,
+    "date": "2026-12-14",
+    "time": "20:00",
+    "home": "hull-city",
+    "away": "tottenham-hotspur",
+    "market": "winOrDraw",
+    "side": "away",
+    "label": "Tottenham to win or draw",
+    "likelihood": 0.723,
     "overall": false,
     "loggedOn": "2026-12-08"
   },
