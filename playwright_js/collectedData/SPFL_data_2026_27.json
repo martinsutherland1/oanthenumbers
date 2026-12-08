@@ -271,6 +271,23 @@
       "xgot_for": 0.84,
       "xgot_against": 4.37,
       "location": "away"
+    },
+    {
+      "date": "2026-12-05",
+      "opposition": "dundee-united",
+      "goals_for": 1,
+      "goals_against": 2,
+      "xG_for": 2,
+      "xG_against": 1.43,
+      "xg_open_play_for": 0.72,
+      "xg_open_play_against": 1.1,
+      "xg_set_play_for": 0.49,
+      "xg_set_play_against": 0.32,
+      "npxg_for": 1.21,
+      "npxg_against": 1.43,
+      "xgot_for": 1.08,
+      "xgot_against": 1.5,
+      "location": "home"
     }
   ],
   "celtic": [
@@ -545,6 +562,23 @@
       "xgot_for": 2.8,
       "xgot_against": 1.03,
       "location": "away"
+    },
+    {
+      "date": "2026-12-05",
+      "opposition": "st-johnstone",
+      "goals_for": 5,
+      "goals_against": 1,
+      "xG_for": 3.14,
+      "xG_against": 0.31,
+      "xg_open_play_for": 0.83,
+      "xg_open_play_against": 0.27,
+      "xg_set_play_for": 0.73,
+      "xg_set_play_against": 0.04,
+      "npxg_for": 1.56,
+      "npxg_against": 0.31,
+      "xgot_for": 4.16,
+      "xgot_against": 0.31,
+      "location": "home"
     }
   ],
   "dundee-fc": [
@@ -819,6 +853,23 @@
       "xgot_for": 1.03,
       "xgot_against": 2.8,
       "location": "home"
+    },
+    {
+      "date": "2026-12-05",
+      "opposition": "falkirk",
+      "goals_for": 1,
+      "goals_against": 0,
+      "xG_for": 1.87,
+      "xG_against": 0.58,
+      "xg_open_play_for": 1.38,
+      "xg_open_play_against": 0.38,
+      "xg_set_play_for": 0.49,
+      "xg_set_play_against": 0.2,
+      "npxg_for": 1.87,
+      "npxg_against": 0.58,
+      "xgot_for": 0.66,
+      "xgot_against": 0.63,
+      "location": "home"
     }
   ],
   "dundee-united": [
@@ -1075,6 +1126,23 @@
       "npxg_against": 1.6,
       "xgot_for": 0.19,
       "xgot_against": 2.42,
+      "location": "away"
+    },
+    {
+      "date": "2026-12-05",
+      "opposition": "aberdeen",
+      "goals_for": 2,
+      "goals_against": 1,
+      "xG_for": 1.43,
+      "xG_against": 2,
+      "xg_open_play_for": 1.1,
+      "xg_open_play_against": 0.72,
+      "xg_set_play_for": 0.32,
+      "xg_set_play_against": 0.49,
+      "npxg_for": 1.43,
+      "npxg_against": 1.21,
+      "xgot_for": 1.5,
+      "xgot_against": 1.08,
       "location": "away"
     }
   ],
@@ -1350,6 +1418,23 @@
       "xgot_for": 0.86,
       "xgot_against": 1.46,
       "location": "home"
+    },
+    {
+      "date": "2026-12-05",
+      "opposition": "dundee-fc",
+      "goals_for": 0,
+      "goals_against": 1,
+      "xG_for": 0.58,
+      "xG_against": 1.87,
+      "xg_open_play_for": 0.38,
+      "xg_open_play_against": 1.38,
+      "xg_set_play_for": 0.2,
+      "xg_set_play_against": 0.49,
+      "npxg_for": 0.58,
+      "npxg_against": 1.87,
+      "xgot_for": 0.63,
+      "xgot_against": 0.66,
+      "location": "away"
     }
   ],
   "heart-midlothian": [
@@ -1607,6 +1692,23 @@
       "xgot_for": 4.37,
       "xgot_against": 0.84,
       "location": "home"
+    },
+    {
+      "date": "2026-12-05",
+      "opposition": "st-mirren",
+      "goals_for": 5,
+      "goals_against": 0,
+      "xG_for": 2.44,
+      "xG_against": 0.43,
+      "xg_open_play_for": 0.9,
+      "xg_open_play_against": 0.42,
+      "xg_set_play_for": 0.75,
+      "xg_set_play_against": 0.01,
+      "npxg_for": 1.65,
+      "npxg_against": 0.43,
+      "xgot_for": 3.24,
+      "xgot_against": 0.13,
+      "location": "away"
     }
   ],
   "hibernian": [
@@ -1881,6 +1983,23 @@
       "xgot_for": 2.04,
       "xgot_against": 1.35,
       "location": "away"
+    },
+    {
+      "date": "2026-12-05",
+      "opposition": "rangers",
+      "goals_for": 1,
+      "goals_against": 2,
+      "xG_for": 1.29,
+      "xG_against": 2.67,
+      "xg_open_play_for": 1.21,
+      "xg_open_play_against": 0.98,
+      "xg_set_play_for": 0.08,
+      "xg_set_play_against": 0.12,
+      "npxg_for": 1.29,
+      "npxg_against": 1.1,
+      "xgot_for": 1.56,
+      "xgot_against": 1.63,
+      "location": "home"
     }
   ],
   "kilmarnock": [
@@ -2155,6 +2274,23 @@
       "xgot_for": 1.35,
       "xgot_against": 2.04,
       "location": "home"
+    },
+    {
+      "date": "2026-12-05",
+      "opposition": "motherwell",
+      "goals_for": 1,
+      "goals_against": 0,
+      "xG_for": 1.32,
+      "xG_against": 1.15,
+      "xg_open_play_for": 1.14,
+      "xg_open_play_against": 0.86,
+      "xg_set_play_for": 0.18,
+      "xg_set_play_against": 0.29,
+      "npxg_for": 1.32,
+      "npxg_against": 1.15,
+      "xgot_for": 1.02,
+      "xgot_against": 0.9,
+      "location": "away"
     }
   ],
   "motherwell": [
@@ -2429,6 +2565,23 @@
       "xgot_for": 1.46,
       "xgot_against": 0.86,
       "location": "away"
+    },
+    {
+      "date": "2026-12-05",
+      "opposition": "kilmarnock",
+      "goals_for": 0,
+      "goals_against": 1,
+      "xG_for": 1.15,
+      "xG_against": 1.32,
+      "xg_open_play_for": 0.86,
+      "xg_open_play_against": 1.14,
+      "xg_set_play_for": 0.29,
+      "xg_set_play_against": 0.18,
+      "npxg_for": 1.15,
+      "npxg_against": 1.32,
+      "xgot_for": 0.9,
+      "xgot_against": 1.02,
+      "location": "home"
     }
   ],
   "rangers": [
@@ -2703,6 +2856,23 @@
       "xgot_for": 2.42,
       "xgot_against": 0.19,
       "location": "home"
+    },
+    {
+      "date": "2026-12-05",
+      "opposition": "hibernian",
+      "goals_for": 2,
+      "goals_against": 1,
+      "xG_for": 2.67,
+      "xG_against": 1.29,
+      "xg_open_play_for": 0.98,
+      "xg_open_play_against": 1.21,
+      "xg_set_play_for": 0.12,
+      "xg_set_play_against": 0.08,
+      "npxg_for": 1.1,
+      "npxg_against": 1.29,
+      "xgot_for": 1.63,
+      "xgot_against": 1.56,
+      "location": "away"
     }
   ],
   "st-johnstone": [
@@ -2977,6 +3147,23 @@
       "xgot_for": 0.93,
       "xgot_against": 1.92,
       "location": "home"
+    },
+    {
+      "date": "2026-12-05",
+      "opposition": "celtic",
+      "goals_for": 1,
+      "goals_against": 5,
+      "xG_for": 0.31,
+      "xG_against": 3.14,
+      "xg_open_play_for": 0.27,
+      "xg_open_play_against": 0.83,
+      "xg_set_play_for": 0.04,
+      "xg_set_play_against": 0.73,
+      "npxg_for": 0.31,
+      "npxg_against": 1.56,
+      "xgot_for": 0.31,
+      "xgot_against": 4.16,
+      "location": "away"
     }
   ],
   "st-mirren": [
@@ -3251,6 +3438,23 @@
       "xgot_for": 1.92,
       "xgot_against": 0.93,
       "location": "away"
+    },
+    {
+      "date": "2026-12-05",
+      "opposition": "heart-midlothian",
+      "goals_for": 0,
+      "goals_against": 5,
+      "xG_for": 0.43,
+      "xG_against": 2.44,
+      "xg_open_play_for": 0.42,
+      "xg_open_play_against": 0.9,
+      "xg_set_play_for": 0.01,
+      "xg_set_play_against": 0.75,
+      "npxg_for": 0.43,
+      "npxg_against": 1.65,
+      "xgot_for": 0.13,
+      "xgot_against": 3.24,
+      "location": "home"
     }
   ]
 }
