@@ -418,6 +418,12 @@
     }
   ],
   "fixtures_11": [
+      {
+      "date": "2027-01-12",
+      "team_home": "dundee-united",
+      "team_away": "hearts",
+      "round": 12
+    },
     {
       "date": "2026-10-31",
       "team_home": "falkirk",
@@ -660,13 +666,13 @@
       "round": 18
     },
     {
-      "date": "2026-12-12",
+      "date": "2027-01-13",
       "team_home": "st-johnstone",
       "team_away": "rangers",
       "round": 18
     },
     {
-      "date": "2026-12-13",
+      "date": "2027-01-13",
       "team_home": "celtic",
       "team_away": "hibernian",
       "round": 18
