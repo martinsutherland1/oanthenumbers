@@ -2790,6 +2790,58 @@
     "loggedOn": "2026-12-15"
   },
   {
+    "league": "laliga",
+    "round": 17,
+    "date": "2026-12-20",
+    "home": "barcelona",
+    "away": "real-sociedad",
+    "market": "win",
+    "side": "home",
+    "label": "Barcelona to win",
+    "likelihood": 0.848,
+    "overall": true,
+    "loggedOn": "2026-12-15"
+  },
+  {
+    "league": "laliga",
+    "round": 17,
+    "date": "2026-12-20",
+    "home": "valencia",
+    "away": "espanyol",
+    "market": "winOrDraw",
+    "side": "home",
+    "label": "Valencia to win or draw",
+    "likelihood": 0.747,
+    "overall": false,
+    "loggedOn": "2026-12-15"
+  },
+  {
+    "league": "laliga",
+    "round": 17,
+    "date": "2026-12-20",
+    "home": "alaves",
+    "away": "elche",
+    "market": "winOrDraw",
+    "side": "home",
+    "label": "Alavés to win or draw",
+    "likelihood": 0.741,
+    "overall": false,
+    "loggedOn": "2026-12-15"
+  },
+  {
+    "league": "laliga",
+    "round": 17,
+    "date": "2026-12-20",
+    "home": "osasuna",
+    "away": "villarreal",
+    "market": "winOrDraw",
+    "side": "away",
+    "label": "Villarreal to win or draw",
+    "likelihood": 0.712,
+    "overall": false,
+    "loggedOn": "2026-12-15"
+  },
+  {
     "league": "spfl",
     "round": 12,
     "date": "TBC",
