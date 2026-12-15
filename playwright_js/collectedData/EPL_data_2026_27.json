@@ -237,6 +237,23 @@
       "xgot_for": 1.05,
       "xgot_against": 2.11,
       "location": "home"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "arsenal",
+      "goals_for": 1,
+      "goals_against": 4,
+      "xG_for": 1.72,
+      "xG_against": 3.71,
+      "xg_open_play_for": 0.69,
+      "xg_open_play_against": 1.49,
+      "xg_set_play_for": 1.04,
+      "xg_set_play_against": 0.65,
+      "npxg_for": 1.72,
+      "npxg_against": 2.14,
+      "xgot_for": 1.18,
+      "xgot_against": 4.05,
+      "location": "away"
     }
   ],
   "arsenal": [
@@ -477,6 +494,23 @@
       "xgot_for": 1.11,
       "xgot_against": 0.98,
       "location": "away"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "afc-bournemouth",
+      "goals_for": 4,
+      "goals_against": 1,
+      "xG_for": 3.71,
+      "xG_against": 1.72,
+      "xg_open_play_for": 1.49,
+      "xg_open_play_against": 0.69,
+      "xg_set_play_for": 0.65,
+      "xg_set_play_against": 1.04,
+      "npxg_for": 2.14,
+      "npxg_against": 1.72,
+      "xgot_for": 4.05,
+      "xgot_against": 1.18,
+      "location": "home"
     }
   ],
   "aston-villa": [
@@ -717,6 +751,23 @@
       "xgot_for": 1.94,
       "xgot_against": 1.52,
       "location": "home"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "coventry-city",
+      "goals_for": 6,
+      "goals_against": 0,
+      "xG_for": 3.3,
+      "xG_against": 0.87,
+      "xg_open_play_for": 2.81,
+      "xg_open_play_against": 0.66,
+      "xg_set_play_for": 0.49,
+      "xg_set_play_against": 0.22,
+      "npxg_for": 3.3,
+      "npxg_against": 0.87,
+      "xgot_for": 3.68,
+      "xgot_against": 0,
+      "location": "away"
     }
   ],
   "brentford": [
@@ -957,6 +1008,23 @@
       "xgot_for": 1.96,
       "xgot_against": 1.46,
       "location": "home"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "fulham",
+      "goals_for": 2,
+      "goals_against": 0,
+      "xG_for": 1.78,
+      "xG_against": 2.02,
+      "xg_open_play_for": 1.08,
+      "xg_open_play_against": 1.58,
+      "xg_set_play_for": 0.69,
+      "xg_set_play_against": 0.44,
+      "npxg_for": 1.78,
+      "npxg_against": 2.02,
+      "xgot_for": 1.29,
+      "xgot_against": 1.51,
+      "location": "away"
     }
   ],
   "brighton-hove-albion": [
@@ -1197,6 +1265,23 @@
       "xgot_for": 0.04,
       "xgot_against": 0.7,
       "location": "away"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "everton",
+      "goals_for": 2,
+      "goals_against": 1,
+      "xG_for": 2.05,
+      "xG_against": 0.73,
+      "xg_open_play_for": 1.32,
+      "xg_open_play_against": 0.53,
+      "xg_set_play_for": 0.72,
+      "xg_set_play_against": 0.2,
+      "npxg_for": 2.05,
+      "npxg_against": 0.73,
+      "xgot_for": 2.33,
+      "xgot_against": 0.52,
+      "location": "home"
     }
   ],
   "chelsea": [
@@ -1437,6 +1522,23 @@
       "xgot_for": 2.82,
       "xgot_against": 0.07,
       "location": "home"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "manchester-city",
+      "goals_for": 3,
+      "goals_against": 3,
+      "xG_for": 1.51,
+      "xG_against": 3.12,
+      "xg_open_play_for": 0.35,
+      "xg_open_play_against": 1.57,
+      "xg_set_play_for": 1.16,
+      "xg_set_play_against": 1.55,
+      "npxg_for": 1.51,
+      "npxg_against": 3.12,
+      "xgot_for": 1.9,
+      "xgot_against": 3.18,
+      "location": "away"
     }
   ],
   "coventry-city": [
@@ -1677,6 +1779,23 @@
       "xgot_for": 1.82,
       "xgot_against": 2.55,
       "location": "away"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "aston-villa",
+      "goals_for": 0,
+      "goals_against": 6,
+      "xG_for": 0.87,
+      "xG_against": 3.3,
+      "xg_open_play_for": 0.66,
+      "xg_open_play_against": 2.81,
+      "xg_set_play_for": 0.22,
+      "xg_set_play_against": 0.49,
+      "npxg_for": 0.87,
+      "npxg_against": 3.3,
+      "xgot_for": 0,
+      "xgot_against": 3.68,
+      "location": "home"
     }
   ],
   "crystal-palace": [
@@ -1917,6 +2036,23 @@
       "xgot_for": 1.52,
       "xgot_against": 1.94,
       "location": "away"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "manchester-united",
+      "goals_for": 2,
+      "goals_against": 1,
+      "xG_for": 1.86,
+      "xG_against": 2.78,
+      "xg_open_play_for": 1.86,
+      "xg_open_play_against": 2.3,
+      "xg_set_play_for": 0,
+      "xg_set_play_against": 0.48,
+      "npxg_for": 1.86,
+      "npxg_against": 2.78,
+      "xgot_for": 2.24,
+      "xgot_against": 1.82,
+      "location": "home"
     }
   ],
   "everton": [
@@ -2157,6 +2293,23 @@
       "xgot_for": 1.98,
       "xgot_against": 1.27,
       "location": "home"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "brighton-hove-albion",
+      "goals_for": 1,
+      "goals_against": 2,
+      "xG_for": 0.73,
+      "xG_against": 2.05,
+      "xg_open_play_for": 0.53,
+      "xg_open_play_against": 1.32,
+      "xg_set_play_for": 0.2,
+      "xg_set_play_against": 0.72,
+      "npxg_for": 0.73,
+      "npxg_against": 2.05,
+      "xgot_for": 0.52,
+      "xgot_against": 2.33,
+      "location": "away"
     }
   ],
   "fulham": [
@@ -2397,6 +2550,23 @@
       "xgot_for": 1.27,
       "xgot_against": 1.98,
       "location": "away"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "brentford",
+      "goals_for": 0,
+      "goals_against": 2,
+      "xG_for": 2.02,
+      "xG_against": 1.78,
+      "xg_open_play_for": 1.58,
+      "xg_open_play_against": 1.08,
+      "xg_set_play_for": 0.44,
+      "xg_set_play_against": 0.69,
+      "npxg_for": 2.02,
+      "npxg_against": 1.78,
+      "xgot_for": 1.51,
+      "xgot_against": 1.29,
+      "location": "home"
     }
   ],
   "hull-city": [
@@ -2637,6 +2807,23 @@
       "xgot_for": 2.11,
       "xgot_against": 1.05,
       "location": "away"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "tottenham-hotspur",
+      "goals_for": 2,
+      "goals_against": 0,
+      "xG_for": 1.37,
+      "xG_against": 1.63,
+      "xg_open_play_for": 0.32,
+      "xg_open_play_against": 0.8,
+      "xg_set_play_for": 0.26,
+      "xg_set_play_against": 0.83,
+      "npxg_for": 0.58,
+      "npxg_against": 1.63,
+      "xgot_for": 1.48,
+      "xgot_against": 0.92,
+      "location": "home"
     }
   ],
   "ipswich-town": [
@@ -2877,6 +3064,23 @@
       "xgot_for": 0.09,
       "xgot_against": 0.98,
       "location": "away"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "newcastle-united",
+      "goals_for": 0,
+      "goals_against": 3,
+      "xG_for": 0.78,
+      "xG_against": 1.13,
+      "xg_open_play_for": 0.59,
+      "xg_open_play_against": 0.97,
+      "xg_set_play_for": 0.18,
+      "xg_set_play_against": 0.16,
+      "npxg_for": 0.78,
+      "npxg_against": 1.13,
+      "xgot_for": 0.03,
+      "xgot_against": 1.46,
+      "location": "home"
     }
   ],
   "leeds-united": [
@@ -3117,6 +3321,23 @@
       "xgot_for": 0.98,
       "xgot_against": 0.09,
       "location": "home"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "liverpool",
+      "goals_for": 0,
+      "goals_against": 0,
+      "xG_for": 1.16,
+      "xG_against": 2.4,
+      "xg_open_play_for": 0.83,
+      "xg_open_play_against": 1.89,
+      "xg_set_play_for": 0.33,
+      "xg_set_play_against": 0.5,
+      "npxg_for": 1.16,
+      "npxg_against": 2.4,
+      "xgot_for": 0.24,
+      "xgot_against": 2.26,
+      "location": "away"
     }
   ],
   "liverpool": [
@@ -3357,6 +3578,23 @@
       "xgot_for": 0.07,
       "xgot_against": 2.82,
       "location": "away"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "leeds-united",
+      "goals_for": 0,
+      "goals_against": 0,
+      "xG_for": 2.4,
+      "xG_against": 1.16,
+      "xg_open_play_for": 1.89,
+      "xg_open_play_against": 0.83,
+      "xg_set_play_for": 0.5,
+      "xg_set_play_against": 0.33,
+      "npxg_for": 2.4,
+      "npxg_against": 1.16,
+      "xgot_for": 2.26,
+      "xgot_against": 0.24,
+      "location": "home"
     }
   ],
   "manchester-city": [
@@ -3597,6 +3835,23 @@
       "xgot_for": 1.46,
       "xgot_against": 1.96,
       "location": "away"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "chelsea",
+      "goals_for": 3,
+      "goals_against": 3,
+      "xG_for": 3.12,
+      "xG_against": 1.51,
+      "xg_open_play_for": 1.57,
+      "xg_open_play_against": 0.35,
+      "xg_set_play_for": 1.55,
+      "xg_set_play_against": 1.16,
+      "npxg_for": 3.12,
+      "npxg_against": 1.51,
+      "xgot_for": 3.18,
+      "xgot_against": 1.9,
+      "location": "home"
     }
   ],
   "manchester-united": [
@@ -3837,6 +4092,23 @@
       "xgot_for": 2.55,
       "xgot_against": 1.82,
       "location": "home"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "crystal-palace",
+      "goals_for": 1,
+      "goals_against": 2,
+      "xG_for": 2.78,
+      "xG_against": 1.86,
+      "xg_open_play_for": 2.3,
+      "xg_open_play_against": 1.86,
+      "xg_set_play_for": 0.48,
+      "xg_set_play_against": 0,
+      "npxg_for": 2.78,
+      "npxg_against": 1.86,
+      "xgot_for": 1.82,
+      "xgot_against": 2.24,
+      "location": "away"
     }
   ],
   "newcastle-united": [
@@ -4077,6 +4349,23 @@
       "xgot_for": 0.92,
       "xgot_against": 1.04,
       "location": "home"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "ipswich-town",
+      "goals_for": 3,
+      "goals_against": 0,
+      "xG_for": 1.13,
+      "xG_against": 0.78,
+      "xg_open_play_for": 0.97,
+      "xg_open_play_against": 0.59,
+      "xg_set_play_for": 0.16,
+      "xg_set_play_against": 0.18,
+      "npxg_for": 1.13,
+      "npxg_against": 0.78,
+      "xgot_for": 1.46,
+      "xgot_against": 0.03,
+      "location": "away"
     }
   ],
   "nottingham-forest": [
@@ -4317,6 +4606,23 @@
       "xgot_for": 0.7,
       "xgot_against": 0.04,
       "location": "home"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "sunderland",
+      "goals_for": 2,
+      "goals_against": 2,
+      "xG_for": 2.08,
+      "xG_against": 2.27,
+      "xg_open_play_for": 1.76,
+      "xg_open_play_against": 0.97,
+      "xg_set_play_for": 0.32,
+      "xg_set_play_against": 1.29,
+      "npxg_for": 2.08,
+      "npxg_against": 2.27,
+      "xgot_for": 1.95,
+      "xgot_against": 2.05,
+      "location": "away"
     }
   ],
   "sunderland": [
@@ -4557,6 +4863,23 @@
       "xgot_for": 1.04,
       "xgot_against": 0.92,
       "location": "away"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "nottingham-forest",
+      "goals_for": 2,
+      "goals_against": 2,
+      "xG_for": 2.27,
+      "xG_against": 2.08,
+      "xg_open_play_for": 0.97,
+      "xg_open_play_against": 1.76,
+      "xg_set_play_for": 1.29,
+      "xg_set_play_against": 0.32,
+      "npxg_for": 2.27,
+      "npxg_against": 2.08,
+      "xgot_for": 2.05,
+      "xgot_against": 1.95,
+      "location": "home"
     }
   ],
   "tottenham-hotspur": [
@@ -4797,6 +5120,23 @@
       "xgot_for": 0.98,
       "xgot_against": 1.11,
       "location": "home"
+    },
+    {
+      "date": "2026-12-12",
+      "opposition": "hull-city",
+      "goals_for": 0,
+      "goals_against": 2,
+      "xG_for": 1.63,
+      "xG_against": 1.37,
+      "xg_open_play_for": 0.8,
+      "xg_open_play_against": 0.32,
+      "xg_set_play_for": 0.83,
+      "xg_set_play_against": 0.26,
+      "npxg_for": 1.63,
+      "npxg_against": 0.58,
+      "xgot_for": 0.92,
+      "xgot_against": 1.48,
+      "location": "away"
     }
   ]
 }
