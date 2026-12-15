@@ -2734,6 +2734,57 @@
     "loggedOn": "2026-12-08"
   },
   {
+    "league": "bundesliga",
+    "round": 14,
+    "date": "2026-12-19",
+    "home": "bayern-munchen",
+    "away": "werder-bremen",
+    "market": "win",
+    "side": "home",
+    "label": "Bayern Munich to win",
+    "likelihood": 0.798,
+    "overall": true,
+    "loggedOn": "2026-12-15"
+  },
+  {
+    "league": "bundesliga",
+    "round": 14,
+    "date": "2026-12-19",
+    "home": "mainz",
+    "away": "koln",
+    "market": "btts",
+    "label": "Both teams to score",
+    "likelihood": 0.687,
+    "overall": false,
+    "loggedOn": "2026-12-15"
+  },
+  {
+    "league": "bundesliga",
+    "round": 14,
+    "date": "2026-12-19",
+    "home": "bayer-leverkusen",
+    "away": "eintracht-frankfurt",
+    "market": "win",
+    "side": "home",
+    "label": "Leverkusen to win",
+    "likelihood": 0.669,
+    "overall": false,
+    "loggedOn": "2026-12-15"
+  },
+  {
+    "league": "bundesliga",
+    "round": 14,
+    "date": "2026-12-19",
+    "home": "schalke",
+    "away": "borussia-monchengladbach",
+    "market": "winOrDraw",
+    "side": "away",
+    "label": "M'gladbach to win or draw",
+    "likelihood": 0.655,
+    "overall": false,
+    "loggedOn": "2026-12-15"
+  },
+  {
     "league": "epl",
     "round": 16,
     "date": "2026-12-19",
